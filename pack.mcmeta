@@ -1,0 +1,14 @@
+{
+    "pack": {
+        "pack_format": 97,
+        "description": "Hitman Custom Skins Pack",
+        "min_format": [
+            97,
+            1
+        ],
+        "max_format": [
+            97,
+            1
+        ]
+    }
+}
